@@ -1,3 +1,5 @@
+
+
 # KITTI Odometry Benchmark
 KITTI Odometry result for GICP, ICP-P2P, NDT, ICP-P2Pl
 
@@ -28,6 +30,7 @@ boost
 ```
 
 example
+The first argument selects the odometry method (`0`-`4`), the second is the KITTI data path, and the third is the result path.
 ```
 ./kitti_odometry 1 /home/wangzhiyong/DataDriver/kitti/ /home/wangzhiyong/DataDriver/kitti_result/ 
 ```
